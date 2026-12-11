@@ -67,10 +67,10 @@ install_java_tracer() {
       echo "MAVEN_OPTS=-javaagent:$filepath_tracer $MAVEN_OPTS"
       ;;
     sbt)
-      echo "SBT_OPTS=-javaagent:$filepath_tracer SBT_OPTS"
+      echo "SBT_OPTS=-javaagent:$filepath_tracer $SBT_OPTS"
       ;;
     ant)
-      echo "ANT_OPTS=-javaagent:$filepath_tracer ANT_OPTS"
+      echo "ANT_OPTS=-javaagent:$filepath_tracer $ANT_OPTS"
       ;;
     all)
       local updated_java_tool_options="-javaagent:$filepath_tracer $JAVA_TOOL_OPTIONS"
